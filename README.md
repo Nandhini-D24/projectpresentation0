@@ -41,7 +41,7 @@ The system ensures data integrity through input validation and prevents duplicat
 2. **Update Employee** – Modifies existing records.  
 3. **Delete Employee** – Removes employee data.  
 4. **View Employees** – Displays all employees in tabular format.  
-5. **Generate Payroll** – Calculates net salary with allowance and deduction logic.  
+5. **Generate Payroll** – Calculates net salary with and deduction logic.  
 6. **View Payroll** – Displays payroll history and reports.
 
 ---
