@@ -1,0 +1,292 @@
+Nov 02, 2025 1:04:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 1:04:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Employee not found with ID: 2
+Nov 02, 2025 1:04:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+SEVERE: Database connection failed!
+Nov 02, 2025 1:07:39 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Application started.
+Nov 02, 2025 1:07:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 1:07:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Employee not found with ID: 6
+Nov 02, 2025 1:07:53 PM org.example.dao.EmployeeDAOImpl addEmployee
+SEVERE: Database connection failed!
+Nov 02, 2025 1:16:25 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Viewed all employee records.
+Nov 02, 2025 1:16:25 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Viewed payroll records.
+Nov 02, 2025 1:17:11 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 1:17:11 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Employee added successfully: dfghk (3)
+Nov 02, 2025 1:27:37 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 02, 2025 1:27:37 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+WARNING: No employee records found in the database.
+Nov 02, 2025 1:29:34 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated for Employee ID: 2
+Nov 02, 2025 1:29:34 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Payroll generation failed for Employee ID: 2
+Nov 02, 2025 1:30:39 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Employee deleted: 2
+Nov 02, 2025 1:30:39 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Deletion cancelled for Employee ID: 2
+Nov 02, 2025 1:33:56 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Employee deleted: 1
+Nov 02, 2025 1:36:46 PM org.example.dao.EmployeeDAOImpl viewPayroll
+WARNING: No payroll records found in database.
+Nov 02, 2025 1:37:39 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 1:37:39 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Employee added successfully: fghjk (1)
+Nov 02, 2025 1:37:57 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated for Employee ID: 1
+Nov 02, 2025 1:38:14 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Displayed 1 payroll records successfully.
+Nov 02, 2025 1:38:36 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Employee deleted: 1
+Nov 02, 2025 1:38:41 PM org.example.dao.EmployeeDAOImpl viewPayroll
+WARNING: No payroll records found in database.
+Nov 02, 2025 1:41:07 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 3 | Basic Salary: 56.0 | Deduction: 2000.0 | Net Salary: -1944.0
+Nov 02, 2025 1:43:17 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 3, Net Salary: -1944.0
+Nov 02, 2025 2:09:22 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 02, 2025 2:09:22 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 2 employee records successfully.
+Nov 02, 2025 2:11:15 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Fetched employee details for deletion: ID 6
+Nov 02, 2025 2:11:20 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Deletion cancelled for Employee ID: 6
+Nov 02, 2025 2:11:33 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 567
+Nov 02, 2025 2:11:36 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 56
+Nov 02, 2025 2:11:39 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 2
+Nov 02, 2025 2:11:42 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Fetched employee details for deletion: ID 3
+Nov 02, 2025 2:11:48 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Deletion cancelled for Employee ID: 3
+Nov 02, 2025 2:18:09 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 7
+Nov 02, 2025 2:18:11 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 2
+Nov 02, 2025 2:18:13 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 1
+Nov 02, 2025 2:18:15 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 4
+Nov 02, 2025 2:18:17 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 5
+Nov 02, 2025 2:18:18 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Fetched employee details for deletion: ID 6
+Nov 02, 2025 2:18:21 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Deletion cancelled for Employee ID: 6
+Nov 02, 2025 2:22:32 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 67
+Nov 02, 2025 2:22:34 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 7
+Nov 02, 2025 2:22:35 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempted to delete non-existent Employee ID: 4
+Nov 02, 2025 2:22:37 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Fetched employee details for deletion: ID 6
+Nov 02, 2025 2:22:39 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Deletion cancelled for Employee ID: 6
+Nov 02, 2025 2:32:25 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 3 - Name updated to fg
+Nov 02, 2025 3:22:26 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 3:22:26 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Employee added successfully: dfghjk (1)
+Nov 02, 2025 3:29:37 PM org.example.dao.EmployeeDAOImpl viewPayroll
+WARNING: No payroll records found in database.
+Nov 02, 2025 3:41:43 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 02, 2025 3:41:43 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+WARNING: No employee records found in the database.
+Nov 02, 2025 3:45:47 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 1 | Basic Salary: 5678.0 | Deduction: 3000.0 | Net Salary: 2678.0
+Nov 02, 2025 3:50:32 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 1 | Basic Salary: 5678.0 | Deduction: 3000.0 | Net Salary: 2678.0
+Nov 02, 2025 3:55:02 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added: 
+Nov 02, 2025 3:55:02 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Employee added successfully: dfgh (3)
+
+
+Nov 02, 2025 4:00:25 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 02, 2025 4:00:30 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Duplicate Employee ID attempt: 1
+Nov 02, 2025 4:00:46 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added successfully: ID=2, Name=sdfghj, Dept=hr, Designation=tester, Salary=3456789.0
+Nov 02, 2025 4:01:46 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 02, 2025 4:01:50 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Duplicate Employee ID attempt: 2
+Nov 02, 2025 4:02:10 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Invalid department entered: ty
+Nov 02, 2025 4:02:17 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Invalid (non-positive) salary entered: -99.0
+Nov 02, 2025 4:02:22 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added successfully: ID=678, Name=dfgh, Dept=it, Designation=tester, Salary=67856.0
+Nov 02, 2025 4:24:12 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Update Employee process started for Employee ID: 1
+Nov 02, 2025 4:24:21 PM org.example.dao.EmployeeDAOImpl updateEmployee
+WARNING: Invalid name entered for Employee ID: 1
+Nov 02, 2025 4:24:24 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Name updated to sdfgh
+Nov 02, 2025 4:24:39 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Department updated to hr
+Nov 02, 2025 4:24:50 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Salary updated to 5678.0
+Nov 02, 2025 4:24:54 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: User exited Update Employee menu (option 6) for Employee ID: 1
+Nov 02, 2025 4:32:40 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Update Employee process started for Employee ID: 1
+Nov 02, 2025 4:32:44 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Name updated to dfg
+Nov 02, 2025 4:32:48 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: User exited Update Employee menu for Employee ID: 1
+Nov 02, 2025 4:33:52 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+WARNING: Attempt to delete non-existing employee ID: 67
+Nov 02, 2025 4:33:54 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 1
+Nov 02, 2025 4:33:57 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion cancelled for ID: 1
+Nov 02, 2025 4:35:14 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 02, 2025 4:35:14 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 4 employee records successfully.
+Nov 02, 2025 4:35:51 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Displayed 2 payroll records successfully.
+Nov 02, 2025 4:38:23 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:40:46 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:42:37 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:42:41 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Attempted payroll generation for invalid Employee ID: 4
+Nov 02, 2025 4:42:43 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 2 | Basic Salary: 3456789.0 | Deduction: 3000.0 | Net Salary: 3453789.0
+Nov 02, 2025 4:43:48 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:47:53 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Attempted payroll generation for invalid Employee ID: 67
+Nov 02, 2025 4:48:31 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 2
+Nov 02, 2025 4:48:40 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:48:43 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 3 | Basic Salary: 56789.0 | Deduction: 2000.0 | Net Salary: 54789.0
+Nov 02, 2025 4:51:31 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Attempted payroll generation for invalid Employee ID: 23
+Nov 02, 2025 4:51:33 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 1
+Nov 02, 2025 4:52:03 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 1
+Nov 02, 2025 4:52:08 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Payroll record deleted for employee ID: 1
+Nov 02, 2025 4:52:08 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee and payroll deleted successfully for ID: 1
+Nov 02, 2025 4:52:08 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion process completed for ID: 1
+Nov 02, 2025 4:52:31 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Displayed 1 payroll records successfully.
+Nov 02, 2025 4:52:51 PM org.example.dao.EmployeeDAOImpl generatePayroll
+WARNING: Duplicate payroll generation attempt for Employee ID: 3
+Nov 02, 2025 10:54:52 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 02, 2025 10:55:14 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added successfully: ID=1, Name=nandhini, Dept=it, Designation=developer, Salary=20000.0
+Nov 02, 2025 11:12:22 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Update Employee process started for Employee ID: 1
+Nov 02, 2025 11:12:29 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Name updated to Nandy
+Nov 02, 2025 11:15:58 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: User exited Update Employee menu for Employee ID: 1
+Nov 02, 2025 11:16:23 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 1
+Nov 02, 2025 11:16:25 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Payroll record deleted for employee ID: 1
+Nov 02, 2025 11:16:25 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee and payroll deleted successfully for ID: 1
+Nov 02, 2025 11:16:25 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion process completed for ID: 1
+Nov 02, 2025 11:20:22 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 02, 2025 11:20:39 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added successfully: ID=1, Name=nandy, Dept=it, Designation=developer, Salary=45679.0
+Nov 02, 2025 11:20:47 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 02, 2025 11:20:47 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 3 employee records successfully.
+Nov 02, 2025 11:24:20 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 1 | Basic Salary: 45679.0 | Deduction: 2000.0 | Net Salary: 43679.0
+Nov 02, 2025 11:29:53 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Displayed 2 payroll records successfully.
+Nov 03, 2025 10:14:09 AM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 03, 2025 10:14:09 AM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 3 employee records successfully.
+Nov 03, 2025 10:14:31 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 3
+Nov 03, 2025 10:14:33 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Payroll record deleted for employee ID: 3
+Nov 03, 2025 10:14:33 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee and payroll deleted successfully for ID: 3
+Nov 03, 2025 10:14:33 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion process completed for ID: 3
+Nov 03, 2025 10:14:49 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 678
+Nov 03, 2025 10:14:51 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Payroll record deleted for employee ID: 678
+Nov 03, 2025 10:14:51 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee and payroll deleted successfully for ID: 678
+Nov 03, 2025 10:14:51 AM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion process completed for ID: 678
+Nov 03, 2025 10:15:01 AM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 03, 2025 10:15:01 AM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 1 employee records successfully.
+Nov 03, 2025 2:39:38 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 03, 2025 2:41:30 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: Add Employee process started.
+Nov 03, 2025 2:41:52 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Invalid department entered: hrr
+Nov 03, 2025 2:42:06 PM org.example.dao.EmployeeDAOImpl addEmployee
+WARNING: Invalid (non-positive) salary entered: -9.0
+Nov 03, 2025 2:42:18 PM org.example.dao.EmployeeDAOImpl addEmployee
+INFO: New employee added successfully: ID=2, Name=vani, Dept=hr, Designation=tester, Salary=20000.0
+Nov 03, 2025 2:43:50 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Update Employee process started for Employee ID: 2
+Nov 03, 2025 2:45:27 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Update Employee process started for Employee ID: 1
+Nov 03, 2025 2:45:38 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: Employee ID 1 - Name updated to vani priya
+Nov 03, 2025 2:45:57 PM org.example.dao.EmployeeDAOImpl updateEmployee
+INFO: User exited Update Employee menu (option 6) for Employee ID: 1
+Nov 03, 2025 2:46:13 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee details fetched for deletion - ID: 1
+Nov 03, 2025 2:46:18 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Payroll record deleted for employee ID: 1
+Nov 03, 2025 2:46:18 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee and payroll deleted successfully for ID: 1
+Nov 03, 2025 2:46:18 PM org.example.dao.EmployeeDAOImpl deleteEmployee
+INFO: Employee deletion process completed for ID: 1
+Nov 03, 2025 2:46:37 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 03, 2025 2:46:37 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 1 employee records successfully.
+Nov 03, 2025 2:47:00 PM org.example.dao.EmployeeDAOImpl generatePayroll
+INFO: Payroll generated successfully for Employee ID: 2 | Basic Salary: 20000.0 | Deduction: 3000.0 | Net Salary: 17000.0
+Nov 03, 2025 2:47:10 PM org.example.dao.EmployeeDAOImpl viewPayroll
+INFO: Displayed 1 payroll records successfully.
+Nov 03, 2025 3:05:44 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Fetching all employee details from database...
+Nov 03, 2025 3:05:44 PM org.example.dao.EmployeeDAOImpl viewAllEmployees
+INFO: Displayed 1 employee records successfully.
